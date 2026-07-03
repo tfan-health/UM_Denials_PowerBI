@@ -53,3 +53,7 @@ Office Visits maintain high claim volume while consistently remaining below the 
 - 📄 [Dashboard PDF](./Healthcare_Claims_Analytics_portfolio.pdf)
 - 📊 [Power BI Report (.pbix)](./Healthcare_Claims_Analytics_portfolio.pbix)
 
+---
+
+## Disclaimer
+This dataset was generated using a Python-based process to mimic realistic healthcare operational and governance workflows. No real patient data or protected health information (PHI) is included.
