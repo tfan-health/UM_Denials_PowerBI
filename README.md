@@ -46,6 +46,7 @@ Office Visits maintain high claim volume while consistently remaining below the 
 - Power BI  
 - DAX (Data Analysis Expressions)  
 - Data modeling (star schema approach)
+- Power Query
   
 ---
 
